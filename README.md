@@ -62,7 +62,6 @@ underrepresented in the dataset.
   promotion response — behavioral data needed
 
 ## Limitations & Next Steps
-- Apply SMOTE to handle class imbalance
 - Add features: satisfaction score, days since last purchase,
   service interaction history
 - Try ensemble models (Random Forest, XGBoost)
